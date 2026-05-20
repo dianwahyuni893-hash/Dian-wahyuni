@@ -1,0 +1,6 @@
+{
+  "name": "Data Input Siswa",
+  "description": "Prototype sistem manajemen dan input data siswa sederhana dengan fitur tambah, lihat, cari, ubah, dan hapus data.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
